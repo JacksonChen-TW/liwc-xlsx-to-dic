@@ -169,3 +169,13 @@ he	1	2	3	7
 ## License
 
 See LICENSE file for details.
+
+## 黃金蘭教授國科會合作說明
+
+與黃金蘭教授（台科大人文社會學科退休副教授）國科會研究計畫合作，開發基於心理學設計的文本分析程式，陳立庭為負責人，與 Stanley 共同開發。
+
+![黃金蘭教授](images/professor.jpg)
+
+![推薦信（電話與 email 已遮蔽）](images/recommendation.jpg)
+
+![推薦信第二頁（電話與 email 已遮蔽）](images/recommendation2.jpg)
